@@ -6,11 +6,11 @@
 #define WIFI_SSID "Galaxy A23 B3E3"
 #define WIFI_PASSWORD "cxty2600"
 
-#define API_KEY "AIzaSyAsTEIrYZ9J84YshhJbSmZOGxKRQ7p0Mqw"
-#define DATABASE_URL "https://dht-test-19700-default-rtdb.asia-southeast1.firebasedatabase.app/"
+#define API_KEY ""
+#define DATABASE_URL ""
 
-#define USER_EMAIL "jame500@gmail.com"
-#define USER_PASSWORD "1234567890"
+#define USER_EMAIL ""
+#define USER_PASSWORD ""
 
 // ================= ตั้งค่า DHT22 และ Relay (2 ช่อง) =================
 #define DHTPIN 14
